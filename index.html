@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6366f1">
+    <title>Noa Caminero | Analista de Datos</title>
+
+    <!-- Script rápido anti-parpadeo para cargar el tema guardado -->
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.setAttribute('data-bs-theme', 'dark');
+        }
+    </script>
+
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item ms-3">
+                        <button id="theme-toggle" class="btn btn-link text-dark" aria-label="Cambiar tema">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="display-3 fw-bold">Hola, soy Noa Caminero 👋</h1>
+                    <p class="lead mb-4">Analista de Datos • Especialista en Bases de Datos • Freelancer</p>
+                    <p class="fs-5 text-muted mb-5">Transformo datos en insights accionables para tomar mejores decisiones de negocio.</p>
+                    
+                    <div class="d-flex gap-3">
+                        <a href="#proyectos" class="btn btn-primary btn-lg px-5">Ver proyectos <i class="bi bi-arrow-right ms-2"></i></a>
+                        <a href="#contacto" class="btn btn-outline-primary btn-lg px-5">Contáctame</a>
+                    </div>
+
+                    <div class="mt-5 d-flex gap-4">
+                        <a href="#" class="social-icon" aria-label="GitHub"><i class="bi bi-github fs-3"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin fs-3"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram fs-3"></i></a>
+                        <a href="#" class="social-icon" aria-label="WhatsApp"><i class="bi bi-whatsapp fs-3"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta lateral -->
+                <div class="col-lg-5 mt-5 mt-lg-0">
+                    <div class="profile-card text-center">
+                        <img src="https://via.placeholder.com/280" alt="Noa Caminero" class="avatar mb-3">
+                        <h4>Noa Caminero</h4>
+                        <p class="text-primary mb-3">Analista de Datos</p>
+                        <div class="d-flex flex-wrap gap-2 justify-content-center">
+                            <span class="tech-chip">Python</span>
+                            <span class="tech-chip">SQL</span>
+                            <span class="tech-chip">Tableau</span>
+                            <span class="tech-chip">Power BI</span>
+                            <span class="tech-chip">R</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Sobre mí <i class="bi bi-stars text-warning"></i></h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p class="lead text-center mb-5">
+                        Analista de datos apasionado por descubrir patrones ocultos y generar valor estratégico 
+                        a través de la interpretación de información.
+                    </p>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="feature-item">
+                                <i class="bi bi-lightning-charge-fill text-primary"></i>
+                                <h5>Velocidad</h5>
+                                <p>Análisis rápidos y eficientes con herramientas modernas.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="feature-item">
+                                <i class="bi bi-shield-check text-primary"></i>
+                                <h5>Precisión</h5>
+                                <p>Insights confiables y visualizaciones claras.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades (CORREGIDO: bg-light cambiado a bg-body-tertiary) -->
+    <section id="habilidades" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Habilidades Técnicas</h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center h-100">
+                        <i class="bi bi-filetype-html fs-1 text-primary"></i>
+                        <h5>Python</h5>
+                        <p>Pandas, NumPy, Matplotlib</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center h-100">
+                        <i class="bi bi-braces fs-1 text-info"></i>
+                        <h5>SQL</h5>
+                        <p>Consultas avanzadas y optimización</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center h-100">
+                        <i class="bi bi-graph-up-arrow fs-1 text-success"></i>
+                        <h5>Tableau</h5>
+                        <p>Visualización interactiva</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center h-100">
+                        <i class="bi bi-palette-fill fs-1 text-warning"></i>
+                        <h5>Power BI</h5>
+                        <p>Modelado y reportes ejecutivos</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="skill-card text-center h-100">
+                        <i class="bi bi-bar-chart-line fs-1 text-danger"></i>
+                        <h5>R</h5>
+                        <p>Análisis estadístico</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Proyectos Destacados</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="project-card">
+                        <div class="project-icon"><i class="bi bi-graph-up-arrow fs-1"></i></div>
+                        <h5>Análisis de Ventas</h5>
+                        <p>Dashboard interactivo con insights de rendimiento comercial.</p>
+                        <span class="badge bg-primary">Python + Power BI</span>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="project-card">
+                        <div class="project-icon"><i class="bi bi-database fs-1"></i></div>
+                        <h5>Optimización de Base de Datos</h5>
+                        <p>Mejora de consultas SQL y modelado de datos.</p>
+                        <span class="badge bg-primary">SQL + Python</span>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="project-card">
+                        <div class="project-icon"><i class="bi bi-bar-chart-line fs-1"></i></div>
+                        <h5>Dashboard Ejecutivo</h5>
+                        <p>Visualización de KPIs para toma de decisiones.</p>
+                        <span class="badge bg-primary">Tableau + R</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto (CORREGIDO: bg-light cambiado a bg-body-tertiary) -->
+    <section id="contacto" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Contáctame <i class="bi bi-rocket-takeoff-fill"></i></h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form id="contact-form">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 py-3">
+                            <i class="bi bi-send me-2"></i> Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <p>Hecho con ❤️ y datos precisos © 2026 Noa Caminero</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script principal para controlar el botón de cambio de tema -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggle = document.getElementById('theme-toggle');
+            const htmlElement = document.documentElement;
+            const icon = themeToggle.querySelector('i');
+
+            // 1. Verificar si el usuario ya tenía una preferencia guardada al cargar la página
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            htmlElement.setAttribute('data-bs-theme', savedTheme);
+            updateIcon(savedTheme);
+
+            // 2. Escuchar el evento de clic en el botón
+            themeToggle.addEventListener('click', () => {
+                const currentTheme = htmlElement.getAttribute('data-bs-theme');
+                const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+                
+                // Aplicar el nuevo tema al elemento <html>
+                htmlElement.setAttribute('data-bs-theme', newTheme);
+                // Guardar la elección del usuario en localStorage
+                localStorage.setItem('theme', newTheme);
+                // Actualizar el icono del botón
+                updateIcon(newTheme);
+            });
+
+            // Función auxiliar para cambiar el icono y el color del botón
+            function updateIcon(theme) {
+                if (theme === 'dark') {
+                    // Si está en modo oscuro, muestra un sol amarillo y cambia el botón para que sea visible
+                    icon.classList.remove('bi-moon-stars-fill');
+                    icon.classList.add('bi-sun-fill');
+                    themeToggle.classList.remove('text-dark');
+                    themeToggle.classList.add('text-warning');
+                } else {
+                    // Si está en modo claro, muestra la luna oscura original
+                    icon.classList.remove('bi-sun-fill');
+                    icon.classList.add('bi-moon-stars-fill');
+                    themeToggle.classList.remove('text-warning');
+                    themeToggle.classList.add('text-dark');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
